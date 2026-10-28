@@ -31,7 +31,7 @@ author_profile: true
  	<li>Overconfidence and Fact-Cheking in the Philippines. (with <a href="https://sites.google.com/view/jose-gloria">Jose Gloria</a>)</li>
  </ul>
  
- ## Working Papers
+## Working Papers
 
  <ul>
  	<li> <a href="https://dariotrujanoochoa.github.io/portfolio/2024-10-30-feedbackMisinfo-2/">Willingness to Verify News Headlines: Experimental Evidence from Mexico</a></li>
