@@ -13,5 +13,5 @@ costs and ideal points of the potential candidates. The comparative predictions 
 citizen-candidate model are shown to hold; however, subjects exhibit substantial degree
 of over-entry from electorally disadvantaged positions.
 
-[Download paper here](https://www.sciencedirect.com/science/article/pii/S2214804324001137)
+[Download paper here](https://dariotrujanoochoa.github.io/files/CITIZEN_CANDIDATES_IN_A_LAB.pdf)
 
